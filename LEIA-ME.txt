@@ -1,0 +1,26 @@
+COMO USAR
+
+1. Descompacta este ficheiro .zip numa pasta do teu computador.
+2. Abre o VS Code.
+3. File > Open Folder > escolhe a pasta "sistema-propinas-flask".
+4. Abre o terminal (Terminal > New Terminal) e escreve, um de cada vez:
+
+   pip install -r requirements.txt
+   python app.py
+
+5. Abre o navegador em: http://localhost:5000
+
+Pronto, o sistema está a funcionar, totalmente offline.
+Os dados ficam guardados no ficheiro database.db (criado automaticamente na primeira vez que corres).
+
+Cada opção do menu tem a sua própria página:
+- http://localhost:5000/            -> Dashboard
+- http://localhost:5000/cadastrar   -> Cadastrar aluno
+- http://localhost:5000/pagamento   -> Registar pagamento
+- http://localhost:5000/lista       -> Todos os alunos
+- http://localhost:5000/devedores   -> Alunos em dívida
+- http://localhost:5000/regularizados -> Alunos regularizados
+- http://localhost:5000/procurar    -> Procurar aluno (e ver histórico)
+
+Se der erro "python não é reconhecido", tens de instalar o Python em https://python.org
+(na instalação, marca a opção "Add Python to PATH").
